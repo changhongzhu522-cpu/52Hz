@@ -1,0 +1,15 @@
+env
+.env
+.env.*
+node_modules/
+dist/
+build/
+out/
+.next/
+coverage/
+logs/
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
