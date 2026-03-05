@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <title>生命牌与生日对应表</title>
+  <style>
+    body { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    table { border-collapse: collapse; width: 100%; max-width: 900px; margin: 20px auto; }
+    th, td { border: 1px solid #ddd; padding: 4px 8px; text-align: center; }
+    th { background: #f5f5f5; }
+    .red { color: #d60000; }
+    .black { color: #000000; }
+  </style>
+</head>
+<body>
+  <h1 style="text-align:center;">生命牌与生日对应表（阳历）</h1>
+  <table>
+    <thead>
+      <tr>
+        <th>Date</th>
+        <th>Card</th>
+      </tr>
+    </thead>
+    <tbody>
+      <!-- January -->
+      <tr><td>01-01</td><td class="black">♠ A</td></tr>
+      <tr><td>01-02</td><td class="black">♠ 2</td></tr>
+      <tr><td>01-03</td><td class="black">♠ 3</td></tr>
+      <tr><td>01-04</td><td class="black">♠ 4</td></tr>
+      <tr><td>01-05</td><td class="black">♠ 5</td></tr>
+      <tr><td>01-06</td><td class="black">♠ 6</td></tr>
+      <tr><td>01-07</td><td class="black">♠ 7</td></tr>
+      <tr><td>01-08</td><td class="black">♠ 8</td></tr>
+      <tr><td>01-09</td><td class="black">♠ 9</td></tr>
+      <tr><td>01-10</td><td class="black">♠ 10</td></tr>
+      <tr><td>01-11</td><td class="black">♠ J</td></tr>
+      <tr><td>01-12</td><td class="black">♠ Q</td></tr>
+      <tr><td>01-13</td><td class="black">♠ K</td></tr>
+      <tr><td>01-14</td><td class="black">♣ A</td></tr>
+      <tr><td>01-15</td><td class="black">♣ 2</td></tr>
+      <tr><td>01-16</td><td class="black">♣ 3</td></tr>
+      <tr><td>01-17</td><td class="black">♣ 4</td></tr>
+      <tr><td>01-18</td><td class="black">♣ 5</td></tr>
+      <tr><td>01-19</td><td class="black">♣ 6</td></tr>
+      <tr><td>01-20</td><td class="black">♣ 7</td></tr>
+      <tr><td>01-21</td><td class="black">♣ 8</td></tr>
+      <tr><td>01-22</td><td class="black">♣ 9</td></tr>
+      <tr><td>01-23</td><td class="black">♣ 10</td></tr>
+      <tr><td>01-24</td><td class="black">♣ J</td></tr>
+      <tr><td>01-25</td><td class="black">♣ Q</td></tr>
+      <tr><td>01-26</td><td class="black">♣ K</td></tr>
+      <tr><td>01-27</td><td class="red">♦ A</td></tr>
